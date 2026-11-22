@@ -122,6 +122,11 @@
             "compactType": "original-with-refresh-rate"
         },
         {
+            "type": "cursor",
+            "keyIcon": "",
+            "key": "║{#green}│ {icon}  Cursor    │{$4}│{#keys}║{$2}"
+        },
+        {
             "type": "gpu",
             "key": "║{#green}│ {icon}  G-Driver  │{$4}│{#keys}║{$2}",
             "format": "{driver}"
