@@ -10,13 +10,13 @@
 [include]
 	path = ~/.config/delta/themes.gitconfig
 
-#[pager]
-#	diff = delta --tui
-#	show = delta --tui
-#	log = delta --tui
+[pager]
+	diff = delta --tui
+	show = delta --tui
+	log = delta --tui
 
-#[sequence]
-#	editor = delta --tui sequence-editor
+[sequence]
+	editor = delta --tui sequence-editor
 
 # Uncomment [user] filed below and paste your username and email in their fields
 #[user]
@@ -34,8 +34,7 @@
 	syntax-theme= "Catppuccin Macchiato"
 	line-numbers = true
 	side-by-side = true
-
-[delta-tui]
+	# TUI
 	file-header = stat  # Head each file with its `git diff --stat` row.
 	start-folded = true # Open every patch with its files folded.
 
