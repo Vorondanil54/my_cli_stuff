@@ -62,10 +62,10 @@
         {
           "type": "project",
           "style": "powerline",
-          "powerline_symbol": "\ue0b0",
-          "template": " \ueb30 {{ .Name }}{{ if .Version }} {{ .Version }}{{ end }} ",
           "foreground": "#ffffff",
           "background": "#cd1d96",
+          "template": " \ueb30 {{ .Name }}{{ if .Version }} {{ .Version }}{{ end }} ",
+          "powerline_symbol": "\ue0b0",
           "options": {}
         }
       ]
@@ -96,12 +96,22 @@
           "invert_powerline": true
         },
         {
-          "type": "react",
+          "type": "pnpm",
           "style": "powerline",
           "powerline_symbol": "\ue0b2",
-          "template": " \ue7ba {{ .Full }} ",
+          "template": " \ue865 {{ .Full }} ",
+          "foreground": "#000000",
+          "background": "#fab51a",
+          "leading_diamond": "\ue0b2",
+          "invert_powerline": true
+        },
+        {
+          "type": "react",
+          "style": "powerline",
           "foreground": "#ffffff",
           "background": "#087ea4",
+          "template": " \ue7ba {{ .Full }} ",
+          "powerline_symbol": "\ue0b2",
           "invert_powerline": true
         },
         {
@@ -121,7 +131,7 @@
           "type": "java",
           "style": "powerline",
           "foreground": "#000000",
-          "background": "#ffa424",
+          "background": "#f29111",
           "template": " \ue738 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
           "powerline_symbol": "\ue0b2",
           "invert_powerline": true
@@ -179,7 +189,7 @@
           "type": "ruby",
           "style": "powerline",
           "foreground": "#ffffff",
-          "background": "#AE1401",
+          "background": "#e2242a",
           "template": " \ue791 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
           "powerline_symbol": "\ue0b2",
           "invert_powerline": true,
@@ -191,10 +201,10 @@
         {
           "type": "lua",
           "style": "powerline",
-          "powerline_symbol": "\ue0b2",
-          "template": " \ue620 {{ .Full }} ",
           "foreground": "#ffffff",
           "background": "#00007f",
+          "template": " \ue620 {{ .Full }} ",
+          "powerline_symbol": "\ue0b2",
           "invert_powerline": true
         },
         {
@@ -225,19 +235,19 @@
         {
           "type": "battery",
           "style": "powerline",
-          "powerline_symbol": "\ue0b2",
-          "template": " {{ if not .Error }}{{ .Icon }}\ueb2d {{ .Percentage }}%{{ end }}{{ .Error }} ",
           "foreground": "#000000",
           "background": "#25c14c",
+          "template": " {{ if not .Error }}{{ .Icon }}\ueb2d {{ .Percentage }}%{{ end }}{{ .Error }} ",
+          "powerline_symbol": "\ue0b2",
           "invert_powerline": true
         },
         {
           "type": "sysinfo",
           "style": "powerline",
-          "powerline_symbol": "\ue0b2",
-          "template": " \uf4bc {{ round .PhysicalPercentUsed .Precision }}% ",
           "foreground": "#ffffff",
           "background": "#2646e3",
+          "template": " \uf4bc {{ round .PhysicalPercentUsed .Precision }}% ",
+          "powerline_symbol": "\ue0b2",
           "invert_powerline": true
         },
         {
