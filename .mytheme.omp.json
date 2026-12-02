@@ -7,7 +7,6 @@
     {
       "type": "prompt",
       "alignment": "left",
-      "force": false,
       "segments": [
         {
           "type": "root",
@@ -26,6 +25,14 @@
           "template": " {{ if .WSL }}WSL at {{ end }}{{ .Icon }} ",
           "powerline_symbol": "\ue0b0",
           "options": {}
+        },
+        {
+          "type": "shell",
+          "style": "powerline",
+          "foreground": "#ffffff",
+          "background": "#2479ce",
+          "template": " \ue795 {{ .Name }} ",
+          "powerline_symbol": "\ue0b0"
         },
         {
           "type": "path",
@@ -75,143 +82,10 @@
       "alignment": "right",
       "segments": [
         {
-          "type": "node",
-          "style": "powerline",
-          "foreground": "#ffffff",
-          "background": "#5fa04e",
-          "template": " \ue718 {{ if .PackageManagerIcon }}{{ .PackageManagerIcon }} {{ end }}{{ .Full }} ",
-          "powerline_symbol": "\ue0b2",
-          "invert_powerline": true,
-          "options": {
-            "fetch_version": true
-          }
-        },
-        {
-          "type": "npm",
-          "style": "powerline",
-          "foreground": "#ffffff",
-          "background": "#cb0000",
-          "template": " \ue71e {{ .Full }} ",
-          "powerline_symbol": "\ue0b2",
-          "invert_powerline": true
-        },
-        {
-          "type": "pnpm",
-          "style": "powerline",
-          "powerline_symbol": "\ue0b2",
-          "template": " \ue865 {{ .Full }} ",
-          "foreground": "#000000",
-          "background": "#fab51a",
-          "leading_diamond": "\ue0b2",
-          "invert_powerline": true
-        },
-        {
-          "type": "react",
-          "style": "powerline",
-          "foreground": "#ffffff",
-          "background": "#087ea4",
-          "template": " \ue7ba {{ .Full }} ",
-          "powerline_symbol": "\ue0b2",
-          "invert_powerline": true
-        },
-        {
-          "type": "python",
-          "style": "powerline",
-          "foreground": "#111111",
-          "background": "#ffd343",
-          "template": " \ue235 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
-          "powerline_symbol": "\ue0b2",
-          "invert_powerline": true,
-          "options": {
-            "display_mode": "files",
-            "fetch_virtual_env": false
-          }
-        },
-        {
-          "type": "java",
-          "style": "powerline",
-          "foreground": "#000000",
-          "background": "#f29111",
-          "template": " \ue738 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
-          "powerline_symbol": "\ue0b2",
-          "invert_powerline": true
-        },
-        {
-          "type": "kotlin",
-          "style": "powerline",
-          "foreground": "#ffffff",
-          "background": "#b818de",
-          "template": " \ue81b {{ .Full }} ",
-          "powerline_symbol": "\ue0b2",
-          "leading_diamond": "\ue0b2",
-          "invert_powerline": true
-        },
-        {
-          "type": "php",
-          "style": "powerline",
-          "foreground": "#000000",
-          "background": "#8c9bd6",
-          "template": " \ue73d {{ .Full }} ",
-          "powerline_symbol": "\ue0b2",
-          "invert_powerline": true
-        },
-        {
-          "type": "dotnet",
-          "style": "powerline",
-          "foreground": "#ffffff",
-          "background": "#512bd4",
-          "template": " \ue648 .NET {{ if .Unsupported }}\uf071{{ else }}{{ .Full }}{{ end }} ",
-          "powerline_symbol": "\ue0b2",
-          "invert_powerline": true
-        },
-        {
-          "type": "rust",
-          "style": "powerline",
-          "foreground": "#000000",
-          "background": "#f74c00",
-          "template": " \ue7a8 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
-          "powerline_symbol": "\ue0b2",
-          "invert_powerline": true
-        },
-        {
-          "type": "go",
-          "style": "powerline",
-          "foreground": "#111111",
-          "background": "#00acd7",
-          "template": " \ue627 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
-          "powerline_symbol": "\ue0b2",
-          "invert_powerline": true,
-          "options": {
-            "fetch_version": true
-          }
-        },
-        {
-          "type": "ruby",
-          "style": "powerline",
-          "foreground": "#ffffff",
-          "background": "#e2242a",
-          "template": " \ue791 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
-          "powerline_symbol": "\ue0b2",
-          "invert_powerline": true,
-          "options": {
-            "display_mode": "files",
-            "fetch_version": true
-          }
-        },
-        {
-          "type": "lua",
-          "style": "powerline",
-          "foreground": "#ffffff",
-          "background": "#00007f",
-          "template": " \ue620 {{ .Full }} ",
-          "powerline_symbol": "\ue0b2",
-          "invert_powerline": true
-        },
-        {
           "type": "executiontime",
           "style": "powerline",
           "foreground": "#000000",
-          "background": "#c4a000",
+          "background": "#e7b80d",
           "template": " \uf252 {{ .FormattedMs }} ",
           "powerline_symbol": "\ue0b2",
           "leading_diamond": "\ue0b2",
@@ -262,6 +136,142 @@
           "options": {
             "time_format": "15:04:05"
           }
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "text",
+          "style": "diamond",
+          "powerline_symbol": "\ue0bc",
+          "template": "dev://",
+          "foreground": "#ffffff",
+          "background": "#303030"
+        },
+        {
+          "type": "node",
+          "style": "powerline",
+          "foreground": "#ffffff",
+          "background": "#5fa04e",
+          "template": " \ue718 {{ if .PackageManagerIcon }}{{ .PackageManagerIcon }} {{ end }}{{ .Full }} ",
+          "powerline_symbol": "\ue0bc",
+          "trailing_diamond": "\ue0bc",
+          "options": {
+            "fetch_version": true
+          }
+        },
+        {
+          "type": "npm",
+          "style": "powerline",
+          "foreground": "#ffffff",
+          "background": "#cb0000",
+          "template": " \ue71e {{ .Full }} ",
+          "powerline_symbol": "\ue0bc"
+        },
+        {
+          "type": "pnpm",
+          "style": "powerline",
+          "foreground": "#000000",
+          "background": "#fab51a",
+          "template": " \ue865 {{ .Full }} ",
+          "powerline_symbol": "\ue0bc",
+          "leading_diamond": "\ue0b2"
+        },
+        {
+          "type": "react",
+          "style": "powerline",
+          "foreground": "#ffffff",
+          "background": "#087ea4",
+          "template": " \ue7ba {{ .Full }} ",
+          "powerline_symbol": "\ue0bc"
+        },
+        {
+          "type": "python",
+          "style": "powerline",
+          "foreground": "#111111",
+          "background": "#ffd343",
+          "template": " \ue235 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
+          "powerline_symbol": "\ue0bc",
+          "options": {
+            "display_mode": "files",
+            "fetch_virtual_env": false
+          }
+        },
+        {
+          "type": "java",
+          "style": "powerline",
+          "foreground": "#000000",
+          "background": "#f29111",
+          "template": " \ue738 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
+          "powerline_symbol": "\ue0bc"
+        },
+        {
+          "type": "kotlin",
+          "style": "powerline",
+          "foreground": "#ffffff",
+          "background": "#b818de",
+          "template": " \ue81b {{ .Full }} ",
+          "powerline_symbol": "\ue0bc",
+          "leading_diamond": "\ue0b2"
+        },
+        {
+          "type": "php",
+          "style": "powerline",
+          "foreground": "#000000",
+          "background": "#8c9bd6",
+          "template": " \ue73d {{ .Full }} ",
+          "powerline_symbol": "\ue0bc"
+        },
+        {
+          "type": "dotnet",
+          "style": "powerline",
+          "foreground": "#ffffff",
+          "background": "#512bd4",
+          "template": " \ue648 .NET {{ if .Unsupported }}\uf071{{ else }}{{ .Full }}{{ end }} ",
+          "powerline_symbol": "\ue0bc"
+        },
+        {
+          "type": "rust",
+          "style": "powerline",
+          "foreground": "#000000",
+          "background": "#f74c00",
+          "template": " \ue7a8 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
+          "powerline_symbol": "\ue0bc"
+        },
+        {
+          "type": "go",
+          "style": "powerline",
+          "foreground": "#111111",
+          "background": "#00acd7",
+          "template": " \ue627 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
+          "powerline_symbol": "\ue0bc",
+          "options": {
+            "fetch_version": true
+          }
+        },
+        {
+          "type": "ruby",
+          "style": "powerline",
+          "foreground": "#ffffff",
+          "background": "#e2242a",
+          "template": " \ue791 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
+          "powerline_symbol": "\ue0bc",
+          "options": {
+            "display_mode": "files",
+            "fetch_version": true
+          }
+        },
+        {
+          "type": "lua",
+          "style": "powerline",
+          "foreground": "#ffffff",
+          "background": "#00007f",
+          "template": " \ue620 {{ .Full }} ",
+          "powerline_symbol": "\ue0bc"
         }
       ]
     },
