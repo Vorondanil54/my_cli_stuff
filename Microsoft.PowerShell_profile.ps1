@@ -24,7 +24,7 @@ function check-nano-backup { Get-ChildItem -Path "~/.nano/backup" }
 
 #=============== Utils Batch Commands ===============
 
-function ezals { eza -l -F=always --color=always --color-scale=all --icons=always -a --group-directories-first -h --loc=lines -m --git --git-repos --no-user @args }
+function ezals { eza -l -F=always --color=always --color-scale=all --icons=always --group-directories-first -h --loc=lines -m --git --git-repos --no-user @args } # Run with -a to output everything, even the hidden files/folders
 
 function matrix { rusty-rain --shade --group large-letters }
 
