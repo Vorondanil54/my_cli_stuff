@@ -2,7 +2,9 @@
 	editor = micro
 	# \"C:\\Users\\shush\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\code\" --wait
 	pager = delta
-	safecrlf = false
+
+	autocrlf = true # "true" is for Windows, will propably use "input" if on Linux/macOS
+	safecrlf = true
 
 [init]
 	defaultbranch = main
