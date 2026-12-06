@@ -1,7 +1,7 @@
 #=============== Utils Batch Commands ===============
 
 ezals() {
-    eza -l -F=always --color=always --color-scale=all --icons=always -a --group-directories-first -h --loc=lines -m --git --git-repos --no-user "$@"
+    eza -l -F=always --color=always --color-scale=all --icons=always --group-directories-first -h --loc=lines -m --git --git-repos --no-user "$@" # Run with -a to output everything, even the hidden files/folders
 }
 
 #=============== Info Fetching ===============
