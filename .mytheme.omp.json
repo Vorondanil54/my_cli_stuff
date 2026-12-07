@@ -169,7 +169,7 @@
           "style": "powerline",
           "foreground": "#ffffff",
           "background": "#cb0000",
-          "template": " \ue71e {{ .Full }} ",
+          "template": " \ue71e {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
           "powerline_symbol": "\ue0bc"
         },
         {
@@ -177,7 +177,7 @@
           "style": "powerline",
           "foreground": "#000000",
           "background": "#fab51a",
-          "template": " \ue865 {{ .Full }} ",
+          "template": " \ue865 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
           "powerline_symbol": "\ue0bc",
           "leading_diamond": "\ue0b2"
         },
@@ -186,7 +186,7 @@
           "style": "powerline",
           "foreground": "#ffffff",
           "background": "#087ea4",
-          "template": " \ue7ba {{ .Full }} ",
+          "template": " \ue7ba {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
           "powerline_symbol": "\ue0bc"
         },
         {
@@ -194,7 +194,7 @@
           "style": "powerline",
           "foreground": "#111111",
           "background": "#ffd343",
-          "template": " \ue235 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
+          "template": " \ue235 {{ if .Error }}{{ .Error }}{{ else }}{{ if .Venv }}{{ .Venv }} {{ end }}{{ .Full }}{{ end }} ",
           "powerline_symbol": "\ue0bc",
           "options": {
             "display_mode": "files",
@@ -214,7 +214,7 @@
           "style": "powerline",
           "foreground": "#ffffff",
           "background": "#b818de",
-          "template": " \ue81b {{ .Full }} ",
+          "template": " \ue81b {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
           "powerline_symbol": "\ue0bc",
           "leading_diamond": "\ue0b2"
         },
@@ -223,7 +223,7 @@
           "style": "powerline",
           "foreground": "#000000",
           "background": "#8c9bd6",
-          "template": " \ue73d {{ .Full }} ",
+          "template": " \ue73d {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
           "powerline_symbol": "\ue0bc"
         },
         {
@@ -270,7 +270,7 @@
           "style": "powerline",
           "foreground": "#ffffff",
           "background": "#00007f",
-          "template": " \ue620 {{ .Full }} ",
+          "template": " \ue620 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }} ",
           "powerline_symbol": "\ue0bc"
         }
       ]
