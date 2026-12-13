@@ -1,4 +1,4 @@
-filetype: gitignore
+filetype: git-ignore
 
 detect:
     filename: ".gitignore$"
